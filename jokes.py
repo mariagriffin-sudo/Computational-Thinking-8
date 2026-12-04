@@ -1,0 +1,6 @@
+print("What does a bee use to brush its hair?")
+input("")
+print("A Honeycomb!")
+print("Why cant you trust stairs?")
+input("")
+print("They are always up to something!")
